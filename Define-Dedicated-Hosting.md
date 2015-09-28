@@ -1,0 +1,11 @@
+It is a service where a client has a server which is assigned to only him. This Dedicated server is not shared with anybody. In the cases of a company or organization where if they lease a Dedicated server they will get complete control over it and it is more flexible than shared or Reseller.
+
+Choice of OS (Operating System) is determined by the price, demand and availability and though Linux is available free, Microsoft increases the cost of running a dedicated server. For Windows OS you will need to pay monthly fee. Using an OS (Operating System) reduces the owner’s burden of site management.
+
+Dedicated server hosting means managing the server which can include doing the following things like Updating the OS,Updating an applications of server, Monitoring the server, Updating the Firewall regularly, Updating anti virus, Performing security audits, Backups and restoration, Disaster recovery, Installing software, Detecting intrusion etc.
+
+Web hosting service providers often charge the owners of websites for the software they use. Many companies now offer software along with dedicated servers at cheap monthly fee. Multiple software’s are available depending on the requirement and servers can be made according to the needs of the business and Applications.
+
+Dedicated servers Mumbai are better choice for the long run as compared to shared servers. Though while setting up a website it may seem cheaper and better to go in for a shared account, as far as your business is concerned dedicated server is always preferable. It provides you the freedom to implement your needs and bring about changes and gives you much needed flexibility. The initial cost may be a deterring factor but after some time of use you will realize the benefits of it.
+
+[best web hosting in india](http://crgsoft.com/) | [dedicated server free trial](http://crgsoft.com/dedicated-servers/) | [cheap hosting vps](http://crgsoft.com/vps-hosting/) | [zimbra collaboration suite hosting](http://crgsoft.com/email-hosting/) | [data center services in india](http://crgsoft.com/datacenter-infrastructure/)
